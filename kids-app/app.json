@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Gyankid",
+    "slug": "gyankid",
+    "scheme": "gyankid",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.gyankid.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0E7490"
+      },
+      "allowBackup": false
+    },
+    "experiments": {
+      "typedRoutes": false
+    },
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.gyankid.app"
+    },
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF8EC"
+    }
+  }
+}

@@ -1,0 +1,3534 @@
+{
+ "code": "starter-hi-en",
+ "version": 2,
+ "langs": [
+  "hi",
+  "en"
+ ],
+ "numberWords": {
+  "hi": [
+   "",
+   "एक",
+   "दो",
+   "तीन",
+   "चार",
+   "पाँच",
+   "छह",
+   "सात",
+   "आठ",
+   "नौ",
+   "दस"
+  ],
+  "en": [
+   "",
+   "one",
+   "two",
+   "three",
+   "four",
+   "five",
+   "six",
+   "seven",
+   "eight",
+   "nine",
+   "ten"
+  ]
+ },
+ "skills": [
+  {
+   "id": "s_count_1_3",
+   "subject": "maths",
+   "minLevel": "balvatika_1",
+   "sortOrder": 10,
+   "prereqs": [],
+   "outcomeRef": null,
+   "title": {
+    "hi": "गिनती 1 से 3",
+    "en": "Counting 1 to 3"
+   }
+  },
+  {
+   "id": "s_count_4_5",
+   "subject": "maths",
+   "minLevel": "balvatika_2",
+   "sortOrder": 20,
+   "prereqs": [
+    "s_count_1_3"
+   ],
+   "outcomeRef": null,
+   "title": {
+    "hi": "गिनती 4 से 5",
+    "en": "Counting 4 to 5"
+   }
+  },
+  {
+   "id": "s_count_6_10",
+   "subject": "maths",
+   "minLevel": "balvatika_3",
+   "sortOrder": 30,
+   "prereqs": [
+    "s_count_4_5"
+   ],
+   "outcomeRef": null,
+   "title": {
+    "hi": "गिनती 6 से 10",
+    "en": "Counting 6 to 10"
+   }
+  },
+  {
+   "id": "s_know_food_plants",
+   "subject": "world_around_us",
+   "minLevel": "balvatika_1",
+   "sortOrder": 10,
+   "prereqs": [],
+   "outcomeRef": null,
+   "title": {
+    "hi": "फल और पौधे",
+    "en": "Fruits and plants"
+   }
+  },
+  {
+   "id": "s_know_animals",
+   "subject": "world_around_us",
+   "minLevel": "balvatika_1",
+   "sortOrder": 20,
+   "prereqs": [],
+   "outcomeRef": null,
+   "title": {
+    "hi": "जानवर और पक्षी",
+    "en": "Animals and birds"
+   }
+  },
+  {
+   "id": "s_know_vehicles",
+   "subject": "world_around_us",
+   "minLevel": "balvatika_1",
+   "sortOrder": 30,
+   "prereqs": [],
+   "outcomeRef": null,
+   "title": {
+    "hi": "सवारियाँ",
+    "en": "Things that carry us"
+   }
+  },
+  {
+   "id": "s_listen_words",
+   "subject": "language",
+   "minLevel": "balvatika_1",
+   "sortOrder": 10,
+   "prereqs": [],
+   "outcomeRef": null,
+   "title": {
+    "hi": "सुनो और पहचानो",
+    "en": "Listen and find"
+   }
+  },
+  {
+   "id": "s_sort_groups",
+   "subject": "logic",
+   "minLevel": "balvatika_2",
+   "sortOrder": 10,
+   "prereqs": [],
+   "outcomeRef": null,
+   "title": {
+    "hi": "समूह बनाओ",
+    "en": "Sort into groups"
+   }
+  },
+  {
+   "id": "s_pattern_ab",
+   "subject": "logic",
+   "minLevel": "balvatika_2",
+   "sortOrder": 20,
+   "prereqs": [],
+   "outcomeRef": null,
+   "title": {
+    "hi": "क्रम पहचानो",
+    "en": "Spot the pattern"
+   }
+  },
+  {
+   "id": "s_pattern_abc",
+   "subject": "logic",
+   "minLevel": "class_1",
+   "sortOrder": 30,
+   "prereqs": [
+    "s_pattern_ab"
+   ],
+   "outcomeRef": null,
+   "title": {
+    "hi": "लंबे क्रम",
+    "en": "Longer patterns"
+   }
+  },
+  {
+   "id": "s_give_1_5",
+   "subject": "maths",
+   "minLevel": "balvatika_2",
+   "sortOrder": 15,
+   "prereqs": [
+    "s_count_1_3"
+   ],
+   "outcomeRef": null,
+   "title": {
+    "hi": "टोकरी भरो: 1 से 5",
+    "en": "Fill the basket: 1 to 5"
+   }
+  },
+  {
+   "id": "s_give_6_10",
+   "subject": "maths",
+   "minLevel": "balvatika_3",
+   "sortOrder": 35,
+   "prereqs": [
+    "s_count_4_5",
+    "s_give_1_5"
+   ],
+   "outcomeRef": null,
+   "title": {
+    "hi": "टोकरी भरो: 6 से 10",
+    "en": "Fill the basket: 6 to 10"
+   }
+  }
+ ],
+ "groups": {
+  "food_plants": {
+   "name": {
+    "hi": "फल और पौधे",
+    "en": "Fruits and plants"
+   },
+   "glyph": "🥭"
+  },
+  "animals": {
+   "name": {
+    "hi": "जानवर और पक्षी",
+    "en": "Animals and birds"
+   },
+   "glyph": "🐾"
+  },
+  "vehicles": {
+   "name": {
+    "hi": "सवारियाँ",
+    "en": "Things that carry us"
+   },
+   "glyph": "🚌"
+  },
+  "objects": {
+   "name": {
+    "hi": "काम की चीज़ें",
+    "en": "Things we use"
+   },
+   "glyph": "🧺"
+  }
+ },
+ "items": {
+  "diya": {
+   "glyph": "🪔",
+   "group": "objects",
+   "name": {
+    "hi": {
+     "one": "दीया",
+     "many": "दीये"
+    },
+    "en": {
+     "one": "diya",
+     "many": "diyas"
+    }
+   }
+  },
+  "mango": {
+   "glyph": "🥭",
+   "group": "food_plants",
+   "name": {
+    "hi": {
+     "one": "आम",
+     "many": "आम"
+    },
+    "en": {
+     "one": "mango",
+     "many": "mangoes"
+    }
+   }
+  },
+  "kite": {
+   "glyph": "🪁",
+   "group": "objects",
+   "name": {
+    "hi": {
+     "one": "पतंग",
+     "many": "पतंगें"
+    },
+    "en": {
+     "one": "kite",
+     "many": "kites"
+    }
+   }
+  },
+  "coconut": {
+   "glyph": "🥥",
+   "group": "food_plants",
+   "name": {
+    "hi": {
+     "one": "नारियल",
+     "many": "नारियल"
+    },
+    "en": {
+     "one": "coconut",
+     "many": "coconuts"
+    }
+   }
+  },
+  "flower": {
+   "glyph": "🌼",
+   "group": "food_plants",
+   "name": {
+    "hi": {
+     "one": "फूल",
+     "many": "फूल"
+    },
+    "en": {
+     "one": "flower",
+     "many": "flowers"
+    }
+   }
+  },
+  "banana": {
+   "glyph": "🍌",
+   "group": "food_plants",
+   "name": {
+    "hi": {
+     "one": "केला",
+     "many": "केले"
+    },
+    "en": {
+     "one": "banana",
+     "many": "bananas"
+    }
+   }
+  },
+  "parrot": {
+   "glyph": "🦜",
+   "group": "animals",
+   "name": {
+    "hi": {
+     "one": "तोता",
+     "many": "तोते"
+    },
+    "en": {
+     "one": "parrot",
+     "many": "parrots"
+    }
+   }
+  },
+  "cow": {
+   "glyph": "🐄",
+   "group": "animals",
+   "name": {
+    "hi": {
+     "one": "गाय",
+     "many": "गायें"
+    },
+    "en": {
+     "one": "cow",
+     "many": "cows"
+    }
+   }
+  },
+  "peacock": {
+   "glyph": "🦚",
+   "group": "animals",
+   "name": {
+    "hi": {
+     "one": "मोर",
+     "many": "मोर"
+    },
+    "en": {
+     "one": "peacock",
+     "many": "peacocks"
+    }
+   }
+  },
+  "squirrel": {
+   "glyph": "🐿️",
+   "group": "animals",
+   "name": {
+    "hi": {
+     "one": "गिलहरी",
+     "many": "गिलहरियाँ"
+    },
+    "en": {
+     "one": "squirrel",
+     "many": "squirrels"
+    }
+   }
+  },
+  "drum": {
+   "glyph": "🥁",
+   "group": "objects",
+   "name": {
+    "hi": {
+     "one": "ढोल",
+     "many": "ढोल"
+    },
+    "en": {
+     "one": "drum",
+     "many": "drums"
+    }
+   }
+  },
+  "balloon": {
+   "glyph": "🎈",
+   "group": "objects",
+   "name": {
+    "hi": {
+     "one": "गुब्बारा",
+     "many": "गुब्बारे"
+    },
+    "en": {
+     "one": "balloon",
+     "many": "balloons"
+    }
+   }
+  },
+  "bell": {
+   "glyph": "🔔",
+   "group": "objects",
+   "name": {
+    "hi": {
+     "one": "घंटी",
+     "many": "घंटियाँ"
+    },
+    "en": {
+     "one": "bell",
+     "many": "bells"
+    }
+   }
+  },
+  "auto": {
+   "glyph": "🛺",
+   "group": "vehicles",
+   "name": {
+    "hi": {
+     "one": "ऑटो",
+     "many": "ऑटो"
+    },
+    "en": {
+     "one": "auto-rickshaw",
+     "many": "auto-rickshaws"
+    }
+   }
+  },
+  "train": {
+   "glyph": "🚆",
+   "group": "vehicles",
+   "name": {
+    "hi": {
+     "one": "रेलगाड़ी",
+     "many": "रेलगाड़ियाँ"
+    },
+    "en": {
+     "one": "train",
+     "many": "trains"
+    }
+   }
+  },
+  "bus": {
+   "glyph": "🚌",
+   "group": "vehicles",
+   "name": {
+    "hi": {
+     "one": "बस",
+     "many": "बसें"
+    },
+    "en": {
+     "one": "bus",
+     "many": "buses"
+    }
+   }
+  },
+  "bicycle": {
+   "glyph": "🚲",
+   "group": "vehicles",
+   "name": {
+    "hi": {
+     "one": "साइकिल",
+     "many": "साइकिलें"
+    },
+    "en": {
+     "one": "bicycle",
+     "many": "bicycles"
+    }
+   }
+  }
+ },
+ "activities": [
+  {
+   "id": "c-1-diya",
+   "skillId": "s_count_1_3",
+   "type": "count",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "item": "diya",
+    "count": 1,
+    "options": [
+     1,
+     2,
+     3
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "कितने दीये हैं? एक-एक को छूकर गिनो।",
+     "hint": "हर एक को छूओ और साथ में गिनो।"
+    },
+    "en": {
+     "prompt": "How many diyas are there? Tap each one to count.",
+     "hint": "Touch each one and count along."
+    }
+   }
+  },
+  {
+   "id": "c-2-mango",
+   "skillId": "s_count_1_3",
+   "type": "count",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "item": "mango",
+    "count": 2,
+    "options": [
+     1,
+     2,
+     3
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "कितने आम हैं? एक-एक को छूकर गिनो।",
+     "hint": "हर एक को छूओ और साथ में गिनो।"
+    },
+    "en": {
+     "prompt": "How many mangoes are there? Tap each one to count.",
+     "hint": "Touch each one and count along."
+    }
+   }
+  },
+  {
+   "id": "c-3-kite",
+   "skillId": "s_count_1_3",
+   "type": "count",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "item": "kite",
+    "count": 3,
+    "options": [
+     2,
+     3,
+     4
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "कितनी पतंगें हैं? एक-एक को छूकर गिनो।",
+     "hint": "हर एक को छूओ और साथ में गिनो।"
+    },
+    "en": {
+     "prompt": "How many kites are there? Tap each one to count.",
+     "hint": "Touch each one and count along."
+    }
+   }
+  },
+  {
+   "id": "c-4-coconut",
+   "skillId": "s_count_4_5",
+   "type": "count",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "item": "coconut",
+    "count": 4,
+    "options": [
+     3,
+     4,
+     5
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "कितने नारियल हैं? एक-एक को छूकर गिनो।",
+     "hint": "हर एक को छूओ और साथ में गिनो।"
+    },
+    "en": {
+     "prompt": "How many coconuts are there? Tap each one to count.",
+     "hint": "Touch each one and count along."
+    }
+   }
+  },
+  {
+   "id": "c-5-flower",
+   "skillId": "s_count_4_5",
+   "type": "count",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "item": "flower",
+    "count": 5,
+    "options": [
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "कितने फूल हैं? एक-एक को छूकर गिनो।",
+     "hint": "हर एक को छूओ और साथ में गिनो।"
+    },
+    "en": {
+     "prompt": "How many flowers are there? Tap each one to count.",
+     "hint": "Touch each one and count along."
+    }
+   }
+  },
+  {
+   "id": "c-6-banana",
+   "skillId": "s_count_6_10",
+   "type": "count",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "item": "banana",
+    "count": 6,
+    "options": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "कितने केले हैं? एक-एक को छूकर गिनो।",
+     "hint": "हर एक को छूओ और साथ में गिनो।"
+    },
+    "en": {
+     "prompt": "How many bananas are there? Tap each one to count.",
+     "hint": "Touch each one and count along."
+    }
+   }
+  },
+  {
+   "id": "c-7-parrot",
+   "skillId": "s_count_6_10",
+   "type": "count",
+   "difficulty": 4,
+   "status": "published",
+   "payload": {
+    "item": "parrot",
+    "count": 7,
+    "options": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "कितने तोते हैं? एक-एक को छूकर गिनो।",
+     "hint": "हर एक को छूओ और साथ में गिनो।"
+    },
+    "en": {
+     "prompt": "How many parrots are there? Tap each one to count.",
+     "hint": "Touch each one and count along."
+    }
+   }
+  },
+  {
+   "id": "c-8-diya",
+   "skillId": "s_count_6_10",
+   "type": "count",
+   "difficulty": 4,
+   "status": "published",
+   "payload": {
+    "item": "diya",
+    "count": 8,
+    "options": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "कितने दीये हैं? एक-एक को छूकर गिनो।",
+     "hint": "हर एक को छूओ और साथ में गिनो।"
+    },
+    "en": {
+     "prompt": "How many diyas are there? Tap each one to count.",
+     "hint": "Touch each one and count along."
+    }
+   }
+  },
+  {
+   "id": "c-9-mango",
+   "skillId": "s_count_6_10",
+   "type": "count",
+   "difficulty": 5,
+   "status": "published",
+   "payload": {
+    "item": "mango",
+    "count": 9,
+    "options": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "कितने आम हैं? एक-एक को छूकर गिनो।",
+     "hint": "हर एक को छूओ और साथ में गिनो।"
+    },
+    "en": {
+     "prompt": "How many mangoes are there? Tap each one to count.",
+     "hint": "Touch each one and count along."
+    }
+   }
+  },
+  {
+   "id": "c-10-kite",
+   "skillId": "s_count_6_10",
+   "type": "count",
+   "difficulty": 5,
+   "status": "published",
+   "payload": {
+    "item": "kite",
+    "count": 10,
+    "options": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "कितनी पतंगें हैं? एक-एक को छूकर गिनो।",
+     "hint": "हर एक को छूओ और साथ में गिनो।"
+    },
+    "en": {
+     "prompt": "How many kites are there? Tap each one to count.",
+     "hint": "Touch each one and count along."
+    }
+   }
+  },
+  {
+   "id": "m-mango-d1",
+   "skillId": "s_know_food_plants",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "mango",
+    "options": [
+     "coconut",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से आम कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the mango?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-mango-d2",
+   "skillId": "s_know_food_plants",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "mango",
+    "options": [
+     "coconut",
+     "flower",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से आम कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the mango?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-coconut-d1",
+   "skillId": "s_know_food_plants",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "coconut",
+    "options": [
+     "coconut",
+     "flower"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से नारियल कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the coconut?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-coconut-d2",
+   "skillId": "s_know_food_plants",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "coconut",
+    "options": [
+     "banana",
+     "coconut",
+     "flower"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से नारियल कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the coconut?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-flower-d1",
+   "skillId": "s_know_food_plants",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "flower",
+    "options": [
+     "banana",
+     "flower"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से फूल कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the flower?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-flower-d2",
+   "skillId": "s_know_food_plants",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "flower",
+    "options": [
+     "banana",
+     "flower",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से फूल कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the flower?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-banana-d1",
+   "skillId": "s_know_food_plants",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "banana",
+    "options": [
+     "banana",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से केला कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the banana?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-banana-d2",
+   "skillId": "s_know_food_plants",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "banana",
+    "options": [
+     "banana",
+     "coconut",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से केला कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the banana?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-parrot-d1",
+   "skillId": "s_know_animals",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "parrot",
+    "options": [
+     "cow",
+     "parrot"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से तोता कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the parrot?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-parrot-d2",
+   "skillId": "s_know_animals",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "parrot",
+    "options": [
+     "cow",
+     "parrot",
+     "peacock"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से तोता कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the parrot?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-cow-d1",
+   "skillId": "s_know_animals",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "cow",
+    "options": [
+     "cow",
+     "peacock"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से गाय कौन-सी है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the cow?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-cow-d2",
+   "skillId": "s_know_animals",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "cow",
+    "options": [
+     "cow",
+     "peacock",
+     "squirrel"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से गाय कौन-सी है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the cow?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-peacock-d1",
+   "skillId": "s_know_animals",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "peacock",
+    "options": [
+     "peacock",
+     "squirrel"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से मोर कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the peacock?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-peacock-d2",
+   "skillId": "s_know_animals",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "peacock",
+    "options": [
+     "parrot",
+     "peacock",
+     "squirrel"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से मोर कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the peacock?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-squirrel-d1",
+   "skillId": "s_know_animals",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "squirrel",
+    "options": [
+     "parrot",
+     "squirrel"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से गिलहरी कौन-सी है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the squirrel?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-squirrel-d2",
+   "skillId": "s_know_animals",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "squirrel",
+    "options": [
+     "cow",
+     "parrot",
+     "squirrel"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से गिलहरी कौन-सी है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the squirrel?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-auto-d1",
+   "skillId": "s_know_vehicles",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "auto",
+    "options": [
+     "auto",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से ऑटो कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the auto-rickshaw?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-auto-d2",
+   "skillId": "s_know_vehicles",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "auto",
+    "options": [
+     "auto",
+     "bus",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से ऑटो कौन-सा है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the auto-rickshaw?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-train-d1",
+   "skillId": "s_know_vehicles",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "train",
+    "options": [
+     "bus",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से रेलगाड़ी कौन-सी है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the train?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-train-d2",
+   "skillId": "s_know_vehicles",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "train",
+    "options": [
+     "bicycle",
+     "bus",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से रेलगाड़ी कौन-सी है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the train?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-bus-d1",
+   "skillId": "s_know_vehicles",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "bus",
+    "options": [
+     "bicycle",
+     "bus"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से बस कौन-सी है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the bus?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-bus-d2",
+   "skillId": "s_know_vehicles",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "bus",
+    "options": [
+     "auto",
+     "bicycle",
+     "bus"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से बस कौन-सी है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the bus?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-bicycle-d1",
+   "skillId": "s_know_vehicles",
+   "type": "match",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "bicycle",
+    "options": [
+     "auto",
+     "bicycle"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से साइकिल कौन-सी है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the bicycle?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "m-bicycle-d2",
+   "skillId": "s_know_vehicles",
+   "type": "match",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "bicycle",
+    "options": [
+     "auto",
+     "bicycle",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "इनमें से साइकिल कौन-सी है?",
+     "hint": "ध्यान से देखो और छूओ।"
+    },
+    "en": {
+     "prompt": "Which one is the bicycle?",
+     "hint": "Look closely, then tap."
+    }
+   }
+  },
+  {
+   "id": "l-diya-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "diya",
+    "options": [
+     "diya",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-diya-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "diya",
+    "options": [
+     "diya",
+     "drum",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-mango-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "mango",
+    "options": [
+     "kite",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-mango-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "mango",
+    "options": [
+     "coconut",
+     "flower",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-kite-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "kite",
+    "options": [
+     "flower",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-kite-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "kite",
+    "options": [
+     "diya",
+     "drum",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-coconut-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "coconut",
+    "options": [
+     "coconut",
+     "cow"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-coconut-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "coconut",
+    "options": [
+     "coconut",
+     "flower",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-flower-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "flower",
+    "options": [
+     "flower",
+     "peacock"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-flower-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "flower",
+    "options": [
+     "coconut",
+     "flower",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-banana-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "banana",
+    "options": [
+     "banana",
+     "squirrel"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-banana-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "banana",
+    "options": [
+     "banana",
+     "coconut",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-parrot-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "parrot",
+    "options": [
+     "drum",
+     "parrot"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-parrot-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "parrot",
+    "options": [
+     "cow",
+     "parrot",
+     "peacock"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-cow-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "cow",
+    "options": [
+     "balloon",
+     "cow"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-cow-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "cow",
+    "options": [
+     "cow",
+     "parrot",
+     "peacock"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-peacock-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "peacock",
+    "options": [
+     "bell",
+     "peacock"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-peacock-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "peacock",
+    "options": [
+     "cow",
+     "parrot",
+     "peacock"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-squirrel-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "squirrel",
+    "options": [
+     "auto",
+     "squirrel"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-squirrel-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "squirrel",
+    "options": [
+     "cow",
+     "parrot",
+     "squirrel"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-drum-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "drum",
+    "options": [
+     "bus",
+     "drum"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-drum-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "drum",
+    "options": [
+     "diya",
+     "drum",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-balloon-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "balloon",
+    "options": [
+     "balloon",
+     "bicycle"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-balloon-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "balloon",
+    "options": [
+     "balloon",
+     "diya",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-bell-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "bell",
+    "options": [
+     "bell",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-bell-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "bell",
+    "options": [
+     "bell",
+     "diya",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-auto-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "auto",
+    "options": [
+     "auto",
+     "diya"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-auto-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "auto",
+    "options": [
+     "auto",
+     "bus",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-train-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "train",
+    "options": [
+     "mango",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-train-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "train",
+    "options": [
+     "auto",
+     "bus",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-bus-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "bus",
+    "options": [
+     "bus",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-bus-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "bus",
+    "options": [
+     "auto",
+     "bus",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-bicycle-d1",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "target": "bicycle",
+    "options": [
+     "bicycle",
+     "coconut"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "l-bicycle-d2",
+   "skillId": "s_listen_words",
+   "type": "listen",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "target": "bicycle",
+    "options": [
+     "auto",
+     "bicycle",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "सुनो! जो सुनाई दे, उस तस्वीर को छूओ।",
+     "hint": "फिर से सुनने के लिए 🔊 दबाओ।"
+    },
+    "en": {
+     "prompt": "Listen! Tap the picture you hear.",
+     "hint": "Press 🔊 to hear it again."
+    }
+   }
+  },
+  {
+   "id": "s-food_plants-vehicles-d1",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "food_plants",
+     "vehicles"
+    ],
+    "items": [
+     "mango",
+     "auto",
+     "coconut",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-food_plants-vehicles-d2",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "food_plants",
+     "vehicles"
+    ],
+    "items": [
+     "mango",
+     "auto",
+     "coconut",
+     "train",
+     "flower",
+     "bus"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-food_plants-vehicles-d3",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "food_plants",
+     "vehicles"
+    ],
+    "items": [
+     "mango",
+     "auto",
+     "coconut",
+     "train",
+     "flower",
+     "bus",
+     "banana",
+     "bicycle"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-animals-vehicles-d1",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "animals",
+     "vehicles"
+    ],
+    "items": [
+     "cow",
+     "train",
+     "peacock",
+     "bus"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-animals-vehicles-d2",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "animals",
+     "vehicles"
+    ],
+    "items": [
+     "cow",
+     "train",
+     "peacock",
+     "bus",
+     "squirrel",
+     "bicycle"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-animals-vehicles-d3",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "animals",
+     "vehicles"
+    ],
+    "items": [
+     "cow",
+     "train",
+     "peacock",
+     "bus",
+     "squirrel",
+     "bicycle",
+     "parrot",
+     "auto"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-food_plants-animals-d1",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "food_plants",
+     "animals"
+    ],
+    "items": [
+     "flower",
+     "peacock",
+     "banana",
+     "squirrel"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-food_plants-animals-d2",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "food_plants",
+     "animals"
+    ],
+    "items": [
+     "flower",
+     "peacock",
+     "banana",
+     "squirrel",
+     "mango",
+     "parrot"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-food_plants-animals-d3",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "food_plants",
+     "animals"
+    ],
+    "items": [
+     "flower",
+     "peacock",
+     "banana",
+     "squirrel",
+     "mango",
+     "parrot",
+     "coconut",
+     "cow"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-objects-animals-d1",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "objects",
+     "animals"
+    ],
+    "items": [
+     "balloon",
+     "squirrel",
+     "bell",
+     "parrot"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-objects-animals-d2",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "objects",
+     "animals"
+    ],
+    "items": [
+     "balloon",
+     "squirrel",
+     "bell",
+     "parrot",
+     "diya",
+     "cow"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-objects-animals-d3",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "objects",
+     "animals"
+    ],
+    "items": [
+     "balloon",
+     "squirrel",
+     "bell",
+     "parrot",
+     "diya",
+     "cow",
+     "kite",
+     "peacock"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-objects-food_plants-d1",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "objects",
+     "food_plants"
+    ],
+    "items": [
+     "bell",
+     "mango",
+     "diya",
+     "coconut"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-objects-food_plants-d2",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "objects",
+     "food_plants"
+    ],
+    "items": [
+     "bell",
+     "mango",
+     "diya",
+     "coconut",
+     "kite",
+     "flower"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-objects-food_plants-d3",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "objects",
+     "food_plants"
+    ],
+    "items": [
+     "bell",
+     "mango",
+     "diya",
+     "coconut",
+     "kite",
+     "flower",
+     "drum",
+     "banana"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-vehicles-objects-d1",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "vehicles",
+     "objects"
+    ],
+    "items": [
+     "train",
+     "diya",
+     "bus",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-vehicles-objects-d2",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "vehicles",
+     "objects"
+    ],
+    "items": [
+     "train",
+     "diya",
+     "bus",
+     "kite",
+     "bicycle",
+     "drum"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "s-vehicles-objects-d3",
+   "skillId": "s_sort_groups",
+   "type": "sort",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "bins": [
+     "vehicles",
+     "objects"
+    ],
+    "items": [
+     "train",
+     "diya",
+     "bus",
+     "kite",
+     "bicycle",
+     "drum",
+     "auto",
+     "balloon"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "पहले तस्वीर को छूओ, फिर उसके सही समूह को छूओ।",
+     "hint": "सोचो, यह किसके साथ रहेगा?"
+    },
+    "en": {
+     "prompt": "Tap a picture, then tap the group it belongs to.",
+     "hint": "Think about what it goes with."
+    }
+   }
+  },
+  {
+   "id": "p-ab-0",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "unit": "AB",
+    "keys": {
+     "A": "flower",
+     "B": "kite"
+    },
+    "shown": 5,
+    "options": [
+     "diya",
+     "flower",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-aab-0",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "unit": "AAB",
+    "keys": {
+     "A": "flower",
+     "B": "kite"
+    },
+    "shown": 7,
+    "options": [
+     "diya",
+     "flower",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-abb-0",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "unit": "ABB",
+    "keys": {
+     "A": "flower",
+     "B": "kite"
+    },
+    "shown": 7,
+    "options": [
+     "diya",
+     "flower",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-abc-0",
+   "skillId": "s_pattern_abc",
+   "type": "pattern",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "unit": "ABC",
+    "keys": {
+     "A": "flower",
+     "B": "kite",
+     "C": "mango"
+    },
+    "shown": 7,
+    "options": [
+     "flower",
+     "kite",
+     "mango"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-aabb-0",
+   "skillId": "s_pattern_abc",
+   "type": "pattern",
+   "difficulty": 4,
+   "status": "published",
+   "payload": {
+    "unit": "AABB",
+    "keys": {
+     "A": "flower",
+     "B": "kite"
+    },
+    "shown": 9,
+    "options": [
+     "diya",
+     "flower",
+     "kite"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-ab-1",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "unit": "AB",
+    "keys": {
+     "A": "diya",
+     "B": "banana"
+    },
+    "shown": 5,
+    "options": [
+     "banana",
+     "diya",
+     "flower"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-aab-1",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "unit": "AAB",
+    "keys": {
+     "A": "diya",
+     "B": "banana"
+    },
+    "shown": 7,
+    "options": [
+     "banana",
+     "diya",
+     "flower"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-abb-1",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "unit": "ABB",
+    "keys": {
+     "A": "diya",
+     "B": "banana"
+    },
+    "shown": 7,
+    "options": [
+     "banana",
+     "diya",
+     "flower"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-abc-1",
+   "skillId": "s_pattern_abc",
+   "type": "pattern",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "unit": "ABC",
+    "keys": {
+     "A": "diya",
+     "B": "banana",
+     "C": "bus"
+    },
+    "shown": 7,
+    "options": [
+     "banana",
+     "bus",
+     "diya"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-aabb-1",
+   "skillId": "s_pattern_abc",
+   "type": "pattern",
+   "difficulty": 4,
+   "status": "published",
+   "payload": {
+    "unit": "AABB",
+    "keys": {
+     "A": "diya",
+     "B": "banana"
+    },
+    "shown": 9,
+    "options": [
+     "banana",
+     "diya",
+     "flower"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-ab-2",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "unit": "AB",
+    "keys": {
+     "A": "parrot",
+     "B": "train"
+    },
+    "shown": 5,
+    "options": [
+     "cow",
+     "parrot",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-aab-2",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "unit": "AAB",
+    "keys": {
+     "A": "parrot",
+     "B": "train"
+    },
+    "shown": 7,
+    "options": [
+     "cow",
+     "parrot",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-abb-2",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "unit": "ABB",
+    "keys": {
+     "A": "parrot",
+     "B": "train"
+    },
+    "shown": 7,
+    "options": [
+     "cow",
+     "parrot",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-abc-2",
+   "skillId": "s_pattern_abc",
+   "type": "pattern",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "unit": "ABC",
+    "keys": {
+     "A": "parrot",
+     "B": "train",
+     "C": "coconut"
+    },
+    "shown": 7,
+    "options": [
+     "coconut",
+     "parrot",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-aabb-2",
+   "skillId": "s_pattern_abc",
+   "type": "pattern",
+   "difficulty": 4,
+   "status": "published",
+   "payload": {
+    "unit": "AABB",
+    "keys": {
+     "A": "parrot",
+     "B": "train"
+    },
+    "shown": 9,
+    "options": [
+     "cow",
+     "parrot",
+     "train"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-ab-3",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "unit": "AB",
+    "keys": {
+     "A": "cow",
+     "B": "bell"
+    },
+    "shown": 5,
+    "options": [
+     "bell",
+     "cow",
+     "drum"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-aab-3",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "unit": "AAB",
+    "keys": {
+     "A": "cow",
+     "B": "bell"
+    },
+    "shown": 7,
+    "options": [
+     "bell",
+     "cow",
+     "drum"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-abb-3",
+   "skillId": "s_pattern_ab",
+   "type": "pattern",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "unit": "ABB",
+    "keys": {
+     "A": "cow",
+     "B": "bell"
+    },
+    "shown": 7,
+    "options": [
+     "bell",
+     "cow",
+     "drum"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-abc-3",
+   "skillId": "s_pattern_abc",
+   "type": "pattern",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "unit": "ABC",
+    "keys": {
+     "A": "cow",
+     "B": "bell",
+     "C": "balloon"
+    },
+    "shown": 7,
+    "options": [
+     "balloon",
+     "bell",
+     "cow"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "p-aabb-3",
+   "skillId": "s_pattern_abc",
+   "type": "pattern",
+   "difficulty": 4,
+   "status": "published",
+   "payload": {
+    "unit": "AABB",
+    "keys": {
+     "A": "cow",
+     "B": "bell"
+    },
+    "shown": 9,
+    "options": [
+     "bell",
+     "cow",
+     "drum"
+    ]
+   },
+   "text": {
+    "hi": {
+     "prompt": "आगे कौन-सी तस्वीर आएगी?",
+     "hint": "क्रम को ध्यान से देखो।"
+    },
+    "en": {
+     "prompt": "Which picture comes next?",
+     "hint": "Look at the pattern again."
+    }
+   }
+  },
+  {
+   "id": "g-1-coconut",
+   "skillId": "s_give_1_5",
+   "type": "tap",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "item": "coconut",
+    "target": 1,
+    "supply": 4
+   },
+   "text": {
+    "hi": {
+     "prompt": "टोकरी में एक नारियल डालो।",
+     "hint": "एक-एक करके डालो और गिनो।"
+    },
+    "en": {
+     "prompt": "Put one coconut in the basket.",
+     "hint": "Put them in one at a time and count."
+    }
+   }
+  },
+  {
+   "id": "g-2-flower",
+   "skillId": "s_give_1_5",
+   "type": "tap",
+   "difficulty": 1,
+   "status": "published",
+   "payload": {
+    "item": "flower",
+    "target": 2,
+    "supply": 5
+   },
+   "text": {
+    "hi": {
+     "prompt": "टोकरी में दो फूल डालो।",
+     "hint": "एक-एक करके डालो और गिनो।"
+    },
+    "en": {
+     "prompt": "Put two flowers in the basket.",
+     "hint": "Put them in one at a time and count."
+    }
+   }
+  },
+  {
+   "id": "g-3-banana",
+   "skillId": "s_give_1_5",
+   "type": "tap",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "item": "banana",
+    "target": 3,
+    "supply": 6
+   },
+   "text": {
+    "hi": {
+     "prompt": "टोकरी में तीन केले डालो।",
+     "hint": "एक-एक करके डालो और गिनो।"
+    },
+    "en": {
+     "prompt": "Put three bananas in the basket.",
+     "hint": "Put them in one at a time and count."
+    }
+   }
+  },
+  {
+   "id": "g-4-parrot",
+   "skillId": "s_give_1_5",
+   "type": "tap",
+   "difficulty": 2,
+   "status": "published",
+   "payload": {
+    "item": "parrot",
+    "target": 4,
+    "supply": 7
+   },
+   "text": {
+    "hi": {
+     "prompt": "टोकरी में चार तोते डालो।",
+     "hint": "एक-एक करके डालो और गिनो।"
+    },
+    "en": {
+     "prompt": "Put four parrots in the basket.",
+     "hint": "Put them in one at a time and count."
+    }
+   }
+  },
+  {
+   "id": "g-5-diya",
+   "skillId": "s_give_1_5",
+   "type": "tap",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "item": "diya",
+    "target": 5,
+    "supply": 8
+   },
+   "text": {
+    "hi": {
+     "prompt": "टोकरी में पाँच दीये डालो।",
+     "hint": "एक-एक करके डालो और गिनो।"
+    },
+    "en": {
+     "prompt": "Put five diyas in the basket.",
+     "hint": "Put them in one at a time and count."
+    }
+   }
+  },
+  {
+   "id": "g-6-mango",
+   "skillId": "s_give_6_10",
+   "type": "tap",
+   "difficulty": 3,
+   "status": "published",
+   "payload": {
+    "item": "mango",
+    "target": 6,
+    "supply": 9
+   },
+   "text": {
+    "hi": {
+     "prompt": "टोकरी में छह आम डालो।",
+     "hint": "एक-एक करके डालो और गिनो।"
+    },
+    "en": {
+     "prompt": "Put six mangoes in the basket.",
+     "hint": "Put them in one at a time and count."
+    }
+   }
+  },
+  {
+   "id": "g-7-kite",
+   "skillId": "s_give_6_10",
+   "type": "tap",
+   "difficulty": 4,
+   "status": "published",
+   "payload": {
+    "item": "kite",
+    "target": 7,
+    "supply": 10
+   },
+   "text": {
+    "hi": {
+     "prompt": "टोकरी में सात पतंगें डालो।",
+     "hint": "एक-एक करके डालो और गिनो।"
+    },
+    "en": {
+     "prompt": "Put seven kites in the basket.",
+     "hint": "Put them in one at a time and count."
+    }
+   }
+  },
+  {
+   "id": "g-8-coconut",
+   "skillId": "s_give_6_10",
+   "type": "tap",
+   "difficulty": 4,
+   "status": "published",
+   "payload": {
+    "item": "coconut",
+    "target": 8,
+    "supply": 11
+   },
+   "text": {
+    "hi": {
+     "prompt": "टोकरी में आठ नारियल डालो।",
+     "hint": "एक-एक करके डालो और गिनो।"
+    },
+    "en": {
+     "prompt": "Put eight coconuts in the basket.",
+     "hint": "Put them in one at a time and count."
+    }
+   }
+  },
+  {
+   "id": "g-9-flower",
+   "skillId": "s_give_6_10",
+   "type": "tap",
+   "difficulty": 5,
+   "status": "published",
+   "payload": {
+    "item": "flower",
+    "target": 9,
+    "supply": 12
+   },
+   "text": {
+    "hi": {
+     "prompt": "टोकरी में नौ फूल डालो।",
+     "hint": "एक-एक करके डालो और गिनो।"
+    },
+    "en": {
+     "prompt": "Put nine flowers in the basket.",
+     "hint": "Put them in one at a time and count."
+    }
+   }
+  },
+  {
+   "id": "g-10-banana",
+   "skillId": "s_give_6_10",
+   "type": "tap",
+   "difficulty": 5,
+   "status": "published",
+   "payload": {
+    "item": "banana",
+    "target": 10,
+    "supply": 12
+   },
+   "text": {
+    "hi": {
+     "prompt": "टोकरी में दस केले डालो।",
+     "hint": "एक-एक करके डालो और गिनो।"
+    },
+    "en": {
+     "prompt": "Put ten bananas in the basket.",
+     "hint": "Put them in one at a time and count."
+    }
+   }
+  }
+ ]
+}
