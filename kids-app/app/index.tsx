@@ -11,6 +11,7 @@ import { UI, LANG_NAME, LEVEL_LABEL } from '../src/i18n/strings';
 import { applyResult, emptyState, nextActivity } from '../src/engine/path';
 import type { Activity, ClassLevel, Lang, Pack } from '../src/engine/types';
 import { speak } from '../src/audio/speak';
+import { MusicToggle, useBackgroundMusic } from '../src/audio/BackgroundMusic';
 import { color, radius, size, space, type } from '../src/theme/tokens';
 
 export default function App() {
@@ -20,6 +21,11 @@ export default function App() {
   const [state, setState] = useState(emptyState());
   const [solved, setSolved] = useState(false);
   const [wrong, setWrong] = useState(new Set<string>());
+  const { setPaused } = useBackgroundMusic();
+
+  React.useEffect(() => {
+    setPaused(activity?.type === 'listen');
+  }, [activity, setPaused]);
 
   const start = () => {
     if (!lang || !level) return;
@@ -53,12 +59,14 @@ export default function App() {
     <SafeAreaView style={styles.safe}><View style={styles.center}>
       <Text style={[type.xl, styles.title]}>{UI.chooseLanguage[lang ?? 'en']}</Text>
       {(['hi', 'en'] as Lang[]).map((l) => <ChoiceButton key={l} text={LANG_NAME[l]} label={LANG_NAME[l]} state="idle" onPress={() => setLang(l)} />)}
+      <MusicToggle lang="en" />
     </View></SafeAreaView>
   );
 
   if (!level) return (
     <SafeAreaView style={styles.safe}><View style={styles.center}>
       <Text style={[type.xl, styles.title]}>{UI.chooseClass[lang]}</Text>
+      <MusicToggle lang={lang} />
       <View style={styles.grid}>
         {(Object.keys(LEVEL_LABEL) as ClassLevel[]).map((l) => <ChoiceButton key={l} text={LEVEL_LABEL[l][lang]} label={LEVEL_LABEL[l][lang]} state="idle" onPress={() => setLevel(l)} />)}
       </View>
@@ -71,6 +79,7 @@ export default function App() {
       <ScrollView contentContainerStyle={styles.page}>
         <View style={styles.top}>
           <Text style={type.lg}>{UI.home[lang]}</Text>
+          <MusicToggle lang={lang} />
           <Pressable onPress={() => { setLang(null); setLevel(null); setActivity(null); }}><Text style={type.base}>{UI.settings[lang]}</Text></Pressable>
         </View>
         {activity ? <>

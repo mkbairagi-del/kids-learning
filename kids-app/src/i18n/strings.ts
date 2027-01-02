@@ -95,4 +95,6 @@ export const UI = {
   noStories: { hi: 'अभी इस कक्षा के लिए कहानियाँ नहीं हैं।', en: 'There are no stories for this class yet.' },
   showWord: { hi: 'शब्द दिखाओ', en: 'Show the word' },
   basket: { hi: 'टोकरी', en: 'Basket' },
+  musicOn: { hi: 'संगीत चालू', en: 'Music on' },
+  musicOff: { hi: 'संगीत बंद', en: 'Music off' },
 } satisfies Record<string, S>;

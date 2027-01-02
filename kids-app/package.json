@@ -1,6 +1,6 @@
 {
   "name": "gyankid",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "main": "expo-router/entry",
   "scripts": {
@@ -16,15 +16,19 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "doctor": "npx expo-doctor",
     "apk": "eas build --platform android --profile preview",
+    "music": "node scripts/generate-music.mjs",
     "ios": "expo run:ios"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "^2.2.0",
     "@supabase/supabase-js": "*",
     "expo": "~54.0.0",
+    "expo-audio": "~1.1.1",
+    "expo-linking": "~8.0.12",
     "expo-router": "~6.0.24",
     "expo-secure-store": "~15.0.8",
     "expo-speech": "~14.0.8",
+    "expo-system-ui": "~6.0.9",
     "react": "19.1.0",
     "react-native": "0.81.5",
     "react-native-safe-area-context": "~5.6.0",
